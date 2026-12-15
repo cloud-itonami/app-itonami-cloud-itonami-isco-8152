@@ -1,0 +1,2050 @@
+{
+  "actionTypes": {
+    "approve-mill-schedule": {
+      "apiName": "approve-mill-schedule",
+      "description": "Sets governorApproved to true on a scheduling record after MillCoordGovernor validation.",
+      "displayName": "Approve Mill Schedule",
+      "operations": [
+        {
+          "objectTypeApiName": "MillSchedulingRecord",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "entityId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "EntityId",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governorApproved": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "GovernorApproved",
+          "required": false,
+          "typeClasses": []
+        },
+        "loomCount": {
+          "dataType": {
+            "type": "integer"
+          },
+          "description": "",
+          "displayName": "LoomCount",
+          "required": true,
+          "typeClasses": []
+        },
+        "millZone": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "MillZone",
+          "required": true,
+          "typeClasses": []
+        },
+        "shiftEnd": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "ShiftEnd",
+          "required": false,
+          "typeClasses": []
+        },
+        "shiftStart": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "ShiftStart",
+          "required": true,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.approve-mill-schedule",
+      "status": "ACTIVE"
+    },
+    "confirm-supply-delivery": {
+      "apiName": "confirm-supply-delivery",
+      "description": "Records actual delivery against the expectedDelivery timestamp for a supply order.",
+      "displayName": "Confirm Supply Delivery",
+      "operations": [
+        {
+          "objectTypeApiName": "SupplyOrder",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "entityId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "EntityId",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "expectedDelivery": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "ExpectedDelivery",
+          "required": false,
+          "typeClasses": []
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "materialType": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "MaterialType",
+          "required": true,
+          "typeClasses": []
+        },
+        "originFacility": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "OriginFacility",
+          "required": true,
+          "typeClasses": []
+        },
+        "quantity": {
+          "dataType": {
+            "type": "integer"
+          },
+          "description": "",
+          "displayName": "Quantity",
+          "required": true,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.confirm-supply-delivery",
+      "status": "ACTIVE"
+    },
+    "escalate-governor-decision": {
+      "apiName": "escalate-governor-decision",
+      "description": "Marks a governor decision as requiring human-in-the-loop approval per the :request-approval state transition.",
+      "displayName": "Escalate Governor Decision",
+      "operations": [
+        {
+          "objectTypeApiName": "GovernorDecision",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "actorNodeId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ActorNodeId",
+          "required": true,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "decidedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "DecidedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "decisionState": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "DecisionState",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "entityId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "EntityId",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "humanApprovalRequired": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "HumanApprovalRequired",
+          "required": false,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.escalate-governor-decision",
+      "status": "ACTIVE"
+    },
+    "flag-loom-maintenance": {
+      "apiName": "flag-loom-maintenance",
+      "description": "Updates the maintenanceDue timestamp and sets isOperational to false for a loom requiring service.",
+      "displayName": "Flag Loom Maintenance",
+      "operations": [
+        {
+          "objectTypeApiName": "LoomAsset",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "entityId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "EntityId",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "isOperational": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "IsOperational",
+          "required": false,
+          "typeClasses": []
+        },
+        "machineType": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "MachineType",
+          "required": true,
+          "typeClasses": []
+        },
+        "maintenanceDue": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "MaintenanceDue",
+          "required": true,
+          "typeClasses": []
+        },
+        "operatingHours": {
+          "dataType": {
+            "type": "double"
+          },
+          "description": "",
+          "displayName": "OperatingHours",
+          "required": true,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.flag-loom-maintenance",
+      "status": "ACTIVE"
+    },
+    "register-crew-certification": {
+      "apiName": "register-crew-certification",
+      "description": "Updates the certificationLevel and lastSafetyCheck for a crew member after a safety inspection.",
+      "displayName": "Register Crew Certification",
+      "operations": [
+        {
+          "objectTypeApiName": "WeavingCrewMember",
+          "type": "createObject"
+        }
+      ],
+      "parameters": {
+        "certificationLevel": {
+          "dataType": {
+            "type": "integer"
+          },
+          "description": "",
+          "displayName": "CertificationLevel",
+          "required": true,
+          "typeClasses": []
+        },
+        "createdAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "CreatedAt",
+          "required": true,
+          "typeClasses": []
+        },
+        "crewRole": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "CrewRole",
+          "required": true,
+          "typeClasses": []
+        },
+        "egressPermitted": {
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "",
+          "displayName": "EgressPermitted",
+          "required": true,
+          "typeClasses": []
+        },
+        "entityId": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "EntityId",
+          "required": true,
+          "typeClasses": []
+        },
+        "executionMode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ExecutionMode",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "VALIDATE_ONLY",
+                    "value": "VALIDATE_ONLY"
+                  },
+                  {
+                    "displayName": "VALIDATE_AND_EXECUTE",
+                    "value": "VALIDATE_AND_EXECUTE"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "governanceStatus": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "GovernanceStatus",
+          "required": true,
+          "typeClasses": [],
+          "validation": {
+            "defaultValidation": {
+              "allowedValues": {
+                "options": [
+                  {
+                    "displayName": "admitted",
+                    "value": "admitted"
+                  },
+                  {
+                    "displayName": "passed",
+                    "value": "passed"
+                  },
+                  {
+                    "displayName": "recorded",
+                    "value": "recorded"
+                  },
+                  {
+                    "displayName": "blocked",
+                    "value": "blocked"
+                  }
+                ],
+                "otherValuesAllowed": false,
+                "type": "oneOf"
+              }
+            }
+          }
+        },
+        "iscoCode": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "IscoCode",
+          "required": true,
+          "typeClasses": []
+        },
+        "lastSafetyCheck": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "LastSafetyCheck",
+          "required": false,
+          "typeClasses": []
+        },
+        "updatedAt": {
+          "dataType": {
+            "type": "timestamp"
+          },
+          "description": "",
+          "displayName": "UpdatedAt",
+          "required": false,
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "dataType": {
+            "type": "string"
+          },
+          "description": "",
+          "displayName": "ValidationDigest",
+          "required": true,
+          "typeClasses": []
+        }
+      },
+      "rid": "ri.action.register-crew-certification",
+      "status": "ACTIVE"
+    }
+  },
+  "actionTypesFullMetadata": {},
+  "interfaceTypes": {
+    "DomainGovernedArtifact": {
+      "allExtendsInterfaces": [],
+      "allLinks": {},
+      "allProperties": {
+        "egressPermitted": {
+          "apiName": "egressPermitted",
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "Green-Cross ADR-2608130100 egress posture (false by default).",
+          "displayName": "Egress Permitted",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.egressPermitted",
+          "typeClasses": []
+        },
+        "executionMode": {
+          "apiName": "executionMode",
+          "dataType": {
+            "type": "string"
+          },
+          "description": "Palantir OSDK governed execution mode.",
+          "displayName": "Execution Mode",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.executionMode",
+          "typeClasses": []
+        },
+        "governanceStatus": {
+          "apiName": "governanceStatus",
+          "dataType": {
+            "type": "string"
+          },
+          "description": "Fail-closed OSDK governance state.",
+          "displayName": "Governance Status",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.governanceStatus",
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "apiName": "validationDigest",
+          "dataType": {
+            "type": "string"
+          },
+          "description": "SHA-256 digest binding VALIDATE_ONLY admission to VALIDATE_AND_EXECUTE.",
+          "displayName": "Validation Digest",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.validationDigest",
+          "typeClasses": []
+        }
+      },
+      "allPropertiesV2": {},
+      "apiName": "DomainGovernedArtifact",
+      "description": "Common governed interface for cloud-itonami/app-itonami-cloud-itonami-isco-8152 under ADR-2608130100 and ADR-0093.",
+      "displayName": "DomainGovernedArtifact",
+      "extendsInterfaces": [],
+      "implementedByObjectTypes": [],
+      "links": {},
+      "properties": {
+        "egressPermitted": {
+          "apiName": "egressPermitted",
+          "dataType": {
+            "type": "boolean"
+          },
+          "description": "Green-Cross ADR-2608130100 egress posture (false by default).",
+          "displayName": "Egress Permitted",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.egressPermitted",
+          "typeClasses": []
+        },
+        "executionMode": {
+          "apiName": "executionMode",
+          "dataType": {
+            "type": "string"
+          },
+          "description": "Palantir OSDK governed execution mode.",
+          "displayName": "Execution Mode",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.executionMode",
+          "typeClasses": []
+        },
+        "governanceStatus": {
+          "apiName": "governanceStatus",
+          "dataType": {
+            "type": "string"
+          },
+          "description": "Fail-closed OSDK governance state.",
+          "displayName": "Governance Status",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.governanceStatus",
+          "typeClasses": []
+        },
+        "validationDigest": {
+          "apiName": "validationDigest",
+          "dataType": {
+            "type": "string"
+          },
+          "description": "SHA-256 digest binding VALIDATE_ONLY admission to VALIDATE_AND_EXECUTE.",
+          "displayName": "Validation Digest",
+          "required": false,
+          "rid": "ri.interface.DomainGovernedArtifact.validationDigest",
+          "typeClasses": []
+        }
+      },
+      "propertiesV2": {},
+      "rid": "ri.interface.DomainGovernedArtifact"
+    }
+  },
+  "objectTypes": {
+    "GovernorDecision": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "governorDecisions",
+          "cardinality": "MANY",
+          "displayName": "governorDecisions",
+          "linkTypeRid": "ri.GovernorDecision.governor-decision-schedule-gate.MillSchedulingRecord",
+          "objectTypeApiName": "MillSchedulingRecord",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "GovernorDecision",
+        "datasources": [],
+        "description": "An immutable audit-ledger entry recording a MillCoordGovernor decision (approve, escalate, or hold).",
+        "displayName": "Governor Decision",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "entityId",
+        "properties": {
+          "actorNodeId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ActorNodeId",
+            "rid": "ri.GovernorDecision.actorNodeId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.GovernorDecision.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "decidedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "DecidedAt",
+            "rid": "ri.GovernorDecision.decidedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "decisionState": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "DecisionState",
+            "rid": "ri.GovernorDecision.decisionState",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.GovernorDecision.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "entityId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "EntityId",
+            "rid": "ri.GovernorDecision.entityId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.GovernorDecision.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.GovernorDecision.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "humanApprovalRequired": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "HumanApprovalRequired",
+            "rid": "ri.GovernorDecision.humanApprovalRequired",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.GovernorDecision.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.GovernorDecision.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.GovernorDecision",
+        "status": "ACTIVE",
+        "titleProperty": "entityId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "LoomAsset": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "scheduleSlot",
+          "cardinality": "ONE",
+          "displayName": "scheduleSlot",
+          "foreignKeyPropertyApiName": "entityId",
+          "linkTypeRid": "ri.MillSchedulingRecord.loom-asset-schedule-slot.LoomAsset",
+          "objectTypeApiName": "MillSchedulingRecord",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "loomMonitor",
+          "cardinality": "ONE",
+          "displayName": "loomMonitor",
+          "foreignKeyPropertyApiName": "entityId",
+          "linkTypeRid": "ri.PhysaiMeasurement.physai-measurement-loom-monitor.LoomAsset",
+          "objectTypeApiName": "PhysaiMeasurement",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "LoomAsset",
+        "datasources": [],
+        "description": "A physical weaving or knitting machine tracked in the mill asset registry.",
+        "displayName": "Loom Asset",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "entityId",
+        "properties": {
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.LoomAsset.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.LoomAsset.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "entityId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "EntityId",
+            "rid": "ri.LoomAsset.entityId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.LoomAsset.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.LoomAsset.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "isOperational": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "IsOperational",
+            "rid": "ri.LoomAsset.isOperational",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "machineType": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "MachineType",
+            "rid": "ri.LoomAsset.machineType",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "maintenanceDue": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "MaintenanceDue",
+            "rid": "ri.LoomAsset.maintenanceDue",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "operatingHours": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "OperatingHours",
+            "rid": "ri.LoomAsset.operatingHours",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.LoomAsset.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.LoomAsset.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.LoomAsset",
+        "status": "ACTIVE",
+        "titleProperty": "entityId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "MillSchedulingRecord": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "crewMembers",
+          "cardinality": "MANY",
+          "displayName": "crewMembers",
+          "linkTypeRid": "ri.MillSchedulingRecord.mill-scheduling-crew-assignment.WeavingCrewMember",
+          "objectTypeApiName": "WeavingCrewMember",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "loomAssets",
+          "cardinality": "MANY",
+          "displayName": "loomAssets",
+          "linkTypeRid": "ri.MillSchedulingRecord.loom-asset-schedule-slot.LoomAsset",
+          "objectTypeApiName": "LoomAsset",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "millDestination",
+          "cardinality": "ONE",
+          "displayName": "millDestination",
+          "foreignKeyPropertyApiName": "entityId",
+          "linkTypeRid": "ri.SupplyOrder.supply-order-mill-destination.MillSchedulingRecord",
+          "objectTypeApiName": "SupplyOrder",
+          "status": "ACTIVE"
+        },
+        {
+          "apiName": "scheduleGate",
+          "cardinality": "ONE",
+          "displayName": "scheduleGate",
+          "foreignKeyPropertyApiName": "entityId",
+          "linkTypeRid": "ri.GovernorDecision.governor-decision-schedule-gate.MillSchedulingRecord",
+          "objectTypeApiName": "GovernorDecision",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "MillSchedulingRecord",
+        "datasources": [],
+        "description": "A scheduling record for a weaving or knitting mill production run, managed by the MillCoordActor state graph.",
+        "displayName": "Mill Scheduling Record",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "entityId",
+        "properties": {
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.MillSchedulingRecord.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.MillSchedulingRecord.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "entityId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "EntityId",
+            "rid": "ri.MillSchedulingRecord.entityId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.MillSchedulingRecord.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.MillSchedulingRecord.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governorApproved": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "GovernorApproved",
+            "rid": "ri.MillSchedulingRecord.governorApproved",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "loomCount": {
+            "dataType": {
+              "type": "integer"
+            },
+            "displayName": "LoomCount",
+            "rid": "ri.MillSchedulingRecord.loomCount",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "millZone": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "MillZone",
+            "rid": "ri.MillSchedulingRecord.millZone",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "shiftEnd": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "ShiftEnd",
+            "rid": "ri.MillSchedulingRecord.shiftEnd",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "shiftStart": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "ShiftStart",
+            "rid": "ri.MillSchedulingRecord.shiftStart",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.MillSchedulingRecord.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.MillSchedulingRecord.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.MillSchedulingRecord",
+        "status": "ACTIVE",
+        "titleProperty": "entityId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "PhysaiMeasurement": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "physaiMeasurements",
+          "cardinality": "MANY",
+          "displayName": "physaiMeasurements",
+          "linkTypeRid": "ri.PhysaiMeasurement.physai-measurement-loom-monitor.LoomAsset",
+          "objectTypeApiName": "LoomAsset",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "PhysaiMeasurement",
+        "datasources": [],
+        "description": "A physical-AI sensor measurement captured by the mill coordination robot for process monitoring.",
+        "displayName": "Physai Measurement",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "entityId",
+        "properties": {
+          "anomalyFlag": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "AnomalyFlag",
+            "rid": "ri.PhysaiMeasurement.anomalyFlag",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.PhysaiMeasurement.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.PhysaiMeasurement.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "entityId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "EntityId",
+            "rid": "ri.PhysaiMeasurement.entityId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.PhysaiMeasurement.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.PhysaiMeasurement.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "measuredAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "MeasuredAt",
+            "rid": "ri.PhysaiMeasurement.measuredAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "readingValue": {
+            "dataType": {
+              "type": "double"
+            },
+            "displayName": "ReadingValue",
+            "rid": "ri.PhysaiMeasurement.readingValue",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "sensorType": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "SensorType",
+            "rid": "ri.PhysaiMeasurement.sensorType",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.PhysaiMeasurement.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.PhysaiMeasurement.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.PhysaiMeasurement",
+        "status": "ACTIVE",
+        "titleProperty": "entityId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "SupplyOrder": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "supplyOrders",
+          "cardinality": "MANY",
+          "displayName": "supplyOrders",
+          "linkTypeRid": "ri.SupplyOrder.supply-order-mill-destination.MillSchedulingRecord",
+          "objectTypeApiName": "MillSchedulingRecord",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "SupplyOrder",
+        "datasources": [],
+        "description": "A logistics coordination record for raw materials or finished goods moving through the mill.",
+        "displayName": "Supply Order",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "entityId",
+        "properties": {
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.SupplyOrder.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.SupplyOrder.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "entityId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "EntityId",
+            "rid": "ri.SupplyOrder.entityId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.SupplyOrder.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "expectedDelivery": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "ExpectedDelivery",
+            "rid": "ri.SupplyOrder.expectedDelivery",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.SupplyOrder.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "materialType": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "MaterialType",
+            "rid": "ri.SupplyOrder.materialType",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "originFacility": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "OriginFacility",
+            "rid": "ri.SupplyOrder.originFacility",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "quantity": {
+            "dataType": {
+              "type": "integer"
+            },
+            "displayName": "Quantity",
+            "rid": "ri.SupplyOrder.quantity",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.SupplyOrder.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.SupplyOrder.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.SupplyOrder",
+        "status": "ACTIVE",
+        "titleProperty": "entityId"
+      },
+      "sharedPropertyTypeMapping": {}
+    },
+    "WeavingCrewMember": {
+      "implementsInterfaces": [],
+      "implementsInterfaces2": {
+        "DomainGovernedArtifact": {
+          "actionTypes": {},
+          "links": {},
+          "properties": {},
+          "propertiesV2": {}
+        }
+      },
+      "linkTypes": [
+        {
+          "apiName": "schedulingRecord",
+          "cardinality": "ONE",
+          "displayName": "schedulingRecord",
+          "foreignKeyPropertyApiName": "entityId",
+          "linkTypeRid": "ri.MillSchedulingRecord.mill-scheduling-crew-assignment.WeavingCrewMember",
+          "objectTypeApiName": "MillSchedulingRecord",
+          "status": "ACTIVE"
+        }
+      ],
+      "objectType": {
+        "aliases": [],
+        "apiName": "WeavingCrewMember",
+        "datasources": [],
+        "description": "An individual operator or assistant assigned to a weaving or knitting mill production line.",
+        "displayName": "Weaving Crew Member",
+        "icon": {
+          "color": "#2D72D2",
+          "name": "cube",
+          "type": "blueprint"
+        },
+        "pluralDisplayName": "",
+        "primaryKey": "entityId",
+        "properties": {
+          "certificationLevel": {
+            "dataType": {
+              "type": "integer"
+            },
+            "displayName": "CertificationLevel",
+            "rid": "ri.WeavingCrewMember.certificationLevel",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "createdAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "CreatedAt",
+            "rid": "ri.WeavingCrewMember.createdAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "crewRole": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "CrewRole",
+            "rid": "ri.WeavingCrewMember.crewRole",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "egressPermitted": {
+            "dataType": {
+              "type": "boolean"
+            },
+            "displayName": "EgressPermitted",
+            "rid": "ri.WeavingCrewMember.egressPermitted",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "entityId": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "EntityId",
+            "rid": "ri.WeavingCrewMember.entityId",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "executionMode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ExecutionMode",
+            "rid": "ri.WeavingCrewMember.executionMode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "governanceStatus": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "GovernanceStatus",
+            "rid": "ri.WeavingCrewMember.governanceStatus",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "iscoCode": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "IscoCode",
+            "rid": "ri.WeavingCrewMember.iscoCode",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "lastSafetyCheck": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "LastSafetyCheck",
+            "rid": "ri.WeavingCrewMember.lastSafetyCheck",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "updatedAt": {
+            "dataType": {
+              "type": "timestamp"
+            },
+            "displayName": "UpdatedAt",
+            "rid": "ri.WeavingCrewMember.updatedAt",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          },
+          "validationDigest": {
+            "dataType": {
+              "type": "string"
+            },
+            "displayName": "ValidationDigest",
+            "rid": "ri.WeavingCrewMember.validationDigest",
+            "status": {
+              "type": "active"
+            },
+            "typeClasses": [],
+            "visibility": "NORMAL"
+          }
+        },
+        "rid": "ri.WeavingCrewMember",
+        "status": "ACTIVE",
+        "titleProperty": "entityId"
+      },
+      "sharedPropertyTypeMapping": {}
+    }
+  },
+  "ontology": {
+    "apiName": "cloudItonamiAppItonamiCloudItonamiIsco8152",
+    "description": "Governor-gated ontology for weaving and knitting mill scheduling, crew management, and logistics coordination under ISCO-08 code 8152.",
+    "displayName": "Weaving Mill Scheduling Coordination Ontology",
+    "rid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-815-v1"
+  },
+  "queryTypes": {},
+  "sharedPropertyTypes": {
+    "egressPermitted": {
+      "apiName": "egressPermitted",
+      "dataType": {
+        "type": "boolean"
+      },
+      "description": "Green-Cross ADR-2608130100 egress posture (false by default).",
+      "displayName": "Egress Permitted",
+      "rid": "ri.spt.egressPermitted",
+      "typeClasses": []
+    },
+    "executionMode": {
+      "apiName": "executionMode",
+      "dataType": {
+        "type": "string"
+      },
+      "description": "Palantir OSDK governed execution mode.",
+      "displayName": "Execution Mode",
+      "rid": "ri.spt.executionMode",
+      "typeClasses": []
+    },
+    "governanceStatus": {
+      "apiName": "governanceStatus",
+      "dataType": {
+        "type": "string"
+      },
+      "description": "Fail-closed OSDK governance state.",
+      "displayName": "Governance Status",
+      "rid": "ri.spt.governanceStatus",
+      "typeClasses": []
+    },
+    "validationDigest": {
+      "apiName": "validationDigest",
+      "dataType": {
+        "type": "string"
+      },
+      "description": "SHA-256 digest binding VALIDATE_ONLY admission to VALIDATE_AND_EXECUTE.",
+      "displayName": "Validation Digest",
+      "rid": "ri.spt.validationDigest",
+      "typeClasses": []
+    }
+  },
+  "valueTypes": {}
+}
