@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-815-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco8152",
+  "ontologySha256": "548c804f0e3503c670f3f5ebf6f774129e12684310388caccc3c37d5fb1f9b57",
+  "ontologyMetadataSha256": "bc3429e20aec605e3dd72b675088db36ae3bcaf8cb46c57c3917fc08bddb5c08",
+  "sdkTreeSha256": "6b8986babeed42b2a725b89f6c64543b6a9ab436de60cb45f373e05723f46a33",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "c1f7717b158ebe6aba8be98f67ba4c6e050ac77360f6e81db6695f6146b7d09e"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "2ecc195c48326504845a1bae957e094cc3529322e4451bc3ca19637755d887a5"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "f04a5227751933a52be4dda90d48b2a479ab0c07a53dc7023302af5552701d6a"
+    },
+    {
+      "path": "sdk/ontology/actions/approveMillSchedule.ts",
+      "sha256": "67e5bcfc8e0a34212f1d930dc9c8bf27ac9a76406a9bfff1644b70774bee69a5"
+    },
+    {
+      "path": "sdk/ontology/actions/confirmSupplyDelivery.ts",
+      "sha256": "1e7b4299633eb2baf48c8667918ef91d36edaff8e58ab8068a17bc030ab68d4e"
+    },
+    {
+      "path": "sdk/ontology/actions/escalateGovernorDecision.ts",
+      "sha256": "b8c73e6c7346c1641369e8f34dfb0fda5c554f7b2b4260a4af6cf31c47cef60c"
+    },
+    {
+      "path": "sdk/ontology/actions/flagLoomMaintenance.ts",
+      "sha256": "d47e3b6d709c30463a2c75042cade665e7e13b6be74cd301e8c4bf8bcaaf44bc"
+    },
+    {
+      "path": "sdk/ontology/actions/registerCrewCertification.ts",
+      "sha256": "46bcb43be7ceb74bfc85e17c33c36be4fd9cff6a227e2aeb83a4e7333d9303e9"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "f448fde5d3bcc654f00032f40fdb64ba59a3bc802d5124d34582e0bc018237ce"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "e86bac2766ae5a5f7953b9eb4d8f309f79db47cc4ca337b9a8f4c9dc74cb3119"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "72fb6a404aaf5d47e7fc1eee3de30a7419ac3f39ede0533f99cd87ec25ea7505"
+    },
+    {
+      "path": "sdk/ontology/objects/LoomAsset.ts",
+      "sha256": "b7a9a1a567de5104ff7ac086d45665c11d72b0a6d61b75a78e66000496b078cb"
+    },
+    {
+      "path": "sdk/ontology/objects/MillSchedulingRecord.ts",
+      "sha256": "e29cfec65c7fdf6d25215808f85fee3d47cb1cbfad0acf67c34deb1f048102ee"
+    },
+    {
+      "path": "sdk/ontology/objects/PhysaiMeasurement.ts",
+      "sha256": "bc678ceeed0b81380ef675ec648d53dcbc13c0ff60eaafaab9503ec62ad6bd5d"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyOrder.ts",
+      "sha256": "0815ec33ca5b03ca46f37b61ae2970c9e40c747efbf9cbf4f7437ae5ba92eeb1"
+    },
+    {
+      "path": "sdk/ontology/objects/WeavingCrewMember.ts",
+      "sha256": "3c803e0825490ddb5de54bd068a64a0b33134d221c2600aae4bf8fa086c46ceb"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
