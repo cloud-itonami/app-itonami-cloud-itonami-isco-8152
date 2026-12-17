@@ -1,6 +1,6 @@
-export { GovernorDecision } from './objects/GovernorDecision.js';
-export { LoomAsset } from './objects/LoomAsset.js';
-export { MillSchedulingRecord } from './objects/MillSchedulingRecord.js';
-export { PhysaiMeasurement } from './objects/PhysaiMeasurement.js';
-export { SupplyOrder } from './objects/SupplyOrder.js';
-export { WeavingCrewMember } from './objects/WeavingCrewMember.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isco8152ConceptNode } from './objects/Isco8152ConceptNode.js';
+export { Isco8152CrosswalkEdge } from './objects/Isco8152CrosswalkEdge.js';
+export { Isco8152Receipt } from './objects/Isco8152Receipt.js';
+export { Isco8152SchemeEntry } from './objects/Isco8152SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
