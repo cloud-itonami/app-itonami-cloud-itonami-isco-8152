@@ -1,5 +1,3 @@
-export { approveMillSchedule } from './actions/approveMillSchedule.js';
-export { confirmSupplyDelivery } from './actions/confirmSupplyDelivery.js';
-export { escalateGovernorDecision } from './actions/escalateGovernorDecision.js';
-export { flagLoomMaintenance } from './actions/flagLoomMaintenance.js';
-export { registerCrewCertification } from './actions/registerCrewCertification.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';

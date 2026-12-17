@@ -1,10 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { WeavingCrewMember } from './WeavingCrewMember.js';
-import type { LoomAsset } from './LoomAsset.js';
-import type { SupplyOrder } from './SupplyOrder.js';
-import type { GovernorDecision } from './GovernorDecision.js';
+import type { Isco8152ConceptNode } from './Isco8152ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -18,29 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace MillSchedulingRecord {
+export namespace Isco8152CrosswalkEdge {
   export type PropertyKeys =
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'governorApproved'
-    | 'loomCount'
-    | 'millZone'
-    | 'shiftEnd'
-    | 'shiftStart'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly crewMembers: WeavingCrewMember.ObjectSet;
-    readonly loomAssets: LoomAsset.ObjectSet;
-    readonly millDestination: $SingleLinkAccessor<SupplyOrder>;
-    readonly scheduleGate: $SingleLinkAccessor<GovernorDecision>;
+    readonly sourceConcept: $SingleLinkAccessor<Isco8152ConceptNode>;
   }
 
   export interface Props {
+    /**
+     *   property status: active
+     *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'ConceptNodeId'
+     */
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -50,15 +58,15 @@ export namespace MillSchedulingRecord {
     /**
      *   property status: active
      *
-     *   display name: 'EgressPermitted'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly egressPermitted: $PropType['boolean'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
+     *   display name: 'EgressPermitted'
      */
-    readonly entityId: $PropType['string'];
+    readonly egressPermitted: $PropType['boolean'] | undefined;
     /**
      *   property status: active
      *
@@ -74,33 +82,33 @@ export namespace MillSchedulingRecord {
     /**
      *   property status: active
      *
-     *   display name: 'GovernorApproved'
+     *   display name: 'MappingRelation'
      */
-    readonly governorApproved: $PropType['boolean'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'LoomCount'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly loomCount: $PropType['integer'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'MillZone'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly millZone: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ShiftEnd'
+     *   display name: 'TargetConceptCode'
      */
-    readonly shiftEnd: $PropType['timestamp'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ShiftStart'
+     *   display name: 'TargetSchemeCode'
      */
-    readonly shiftStart: $PropType['timestamp'] | undefined;
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -116,35 +124,35 @@ export namespace MillSchedulingRecord {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<MillSchedulingRecord, MillSchedulingRecord.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco8152CrosswalkEdge, Isco8152CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof MillSchedulingRecord.Props = keyof MillSchedulingRecord.Props,
-  > = $Osdk.Instance<MillSchedulingRecord, OPTIONS, K>;
+    K extends keyof Isco8152CrosswalkEdge.Props = keyof Isco8152CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isco8152CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof MillSchedulingRecord.Props = keyof MillSchedulingRecord.Props,
+    K extends keyof Isco8152CrosswalkEdge.Props = keyof Isco8152CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface MillSchedulingRecord extends $ObjectTypeDefinition {
+export interface Isco8152CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'MillSchedulingRecord';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isco8152CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: MillSchedulingRecord.ObjectSet;
-    props: MillSchedulingRecord.Props;
-    linksType: MillSchedulingRecord.Links;
-    strictProps: MillSchedulingRecord.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'MillSchedulingRecord';
-    description: 'A scheduling record for a weaving or knitting mill production run, managed by the MillCoordActor state graph.';
-    displayName: 'Mill Scheduling Record';
+    objectSet: Isco8152CrosswalkEdge.ObjectSet;
+    props: Isco8152CrosswalkEdge.Props;
+    linksType: Isco8152CrosswalkEdge.Links;
+    strictProps: Isco8152CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isco8152CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISCO-8152 concepts to external registries.';
+    displayName: 'ISCO-8152 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -152,21 +160,30 @@ export interface MillSchedulingRecord extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      crewMembers: $ObjectMetadata.Link<WeavingCrewMember, true>;
-      loomAssets: $ObjectMetadata.Link<LoomAsset, true>;
-      millDestination: $ObjectMetadata.Link<SupplyOrder, false>;
-      scheduleGate: $ObjectMetadata.Link<GovernorDecision, false>;
+      sourceConcept: $ObjectMetadata.Link<Isco8152ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'ConceptNodeId'
+       */
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -176,15 +193,15 @@ export interface MillSchedulingRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EgressPermitted'
+       *   display name: 'CrosswalkEdgeId'
        */
-      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
+       *   display name: 'EgressPermitted'
        */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -200,33 +217,33 @@ export interface MillSchedulingRecord extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'GovernorApproved'
+       *   display name: 'MappingRelation'
        */
-      governorApproved: $PropertyDef<'boolean', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'LoomCount'
+       *   display name: 'OntologyVerificationState'
        */
-      loomCount: $PropertyDef<'integer', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'MillZone'
+       *   display name: 'RepositoryAnchorId'
        */
-      millZone: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ShiftEnd'
+       *   display name: 'TargetConceptCode'
        */
-      shiftEnd: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ShiftStart'
+       *   display name: 'TargetSchemeCode'
        */
-      shiftStart: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -240,21 +257,21 @@ export interface MillSchedulingRecord extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.MillSchedulingRecord';
+    rid: 'ri.Isco8152CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const MillSchedulingRecord = {
+export const Isco8152CrosswalkEdge = {
   type: 'object',
-  apiName: 'MillSchedulingRecord',
+  apiName: 'Isco8152CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.MillSchedulingRecord',
+    rid: 'ri.Isco8152CrosswalkEdge',
   },
-} satisfies MillSchedulingRecord & { internalDoNotUseMetadata: { rid: string } } as MillSchedulingRecord;
+} satisfies Isco8152CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isco8152CrosswalkEdge;
